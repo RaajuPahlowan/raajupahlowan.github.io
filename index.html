@@ -329,9 +329,9 @@
         <p class="note">Bangladesh's biggest job platform: a high-volume native iOS app serving a large user base.</p>
         <ul class="bullets">
           <li>Design, develop, and maintain features for a production native iOS app (<b>Swift, UIKit</b>), using both <b>Storyboard/Auto Layout</b> and <b>programmatic UI</b></li>
-          <li>Delivered the <b>Company Insight, Saved Jobs, Skills section, and Customised CV Module</b> features in line with business and UX requirements</li>
+          <li>Delivered the <b>AI Matching Assessment, Company Insight, Saved Jobs, Skills section, Customised CV Module and more</b> features in line with business and UX requirements</li>
           <li>Built the app's <b>end-to-end push notification system — FCM/APNs integration,</b> a unified handler for 20+ notification types, local persistence, and deep-link routing to the right in-app screen</li>
-          <li>Integrate and maintain <b>REST APIs (Alamofire)</b> for real-time job listing and application data, handling asynchronous responses and JSON parsing end to end</li>
+          <li>Integrate and maintain <b>200+ REST APIs (Alamofire)</b> for real-time job listing and application data, handling asynchronous responses and JSON parsing end to end</li>
           <li>Owned the <b>authentication networking layer</b>: an <b>Alamofire interceptor</b> handling user and public (logged-out) tokens, <b>single-flight token refresh</b> with automatic retry on 401, <b>Keychain</b> token storage, proactive public-token renewal from <b>JWT expiry</b>, and a <b>feature flag</b> for safe rollback</li>
           <li>Debugged login/logout <b>token handover issues</b> and built a <b>test harness</b> to verify token refresh behavior</li>
           <li>Troubleshoot and resolve application <b>crashes, performance issues, and production defects</b> as part of day-to-day feature work</li>
@@ -346,9 +346,9 @@
     <div class="panel glass reveal">
       <p class="eyebrow">My Skillset</p>
       <div class="sg">
-        <h4>Native iOS</h4>
+        <h4>Native iOS & macOS</h4>
         <div class="chips">
-          <span class="chip">Swift</span><span class="chip">SwiftUI</span><span class="chip">UIKit</span><span class="chip">iOS SDK</span><span class="chip">Xcode</span><span class="chip">Auto Layout</span><span class="chip">Storyboard & Programmatic UI</span><span class="chip">Objective-C</span><span class="chip">Combine</span><span class="chip">AVFoundation</span><span class="chip">ARKit</span><span class="chip">Core Data</span>
+          <span class="chip">Swift</span><span class="chip">SwiftUI</span><span class="chip">UIKit</span><span class="chip">AppKit</span><span class="chip">iOS SDK</span><span class="chip">Xcode</span><span class="chip">Auto Layout</span><span class="chip">Storyboard & Programmatic UI</span><span class="chip">Objective-C</span><span class="chip">Combine</span><span class="chip">AVFoundation</span><span class="chip">ARKit</span><span class="chip">Core Data</span>
         </div>
       </div>
       <div class="sg">
@@ -376,13 +376,31 @@
   <section class="sec center" id="projects" data-screen="gallery">
     <div class="panel wide">
       <p class="eyebrow reveal">Featured Projects</p>
-      <h2 class="title reveal">Some of my notable work</h2>
+      <h2 class="title reveal">Some of my notable works</h2>
       <div class="proj-grid">
+
+        <a class="card tilt reveal" href="https://github.com/RaajuPahlowan/HabitGrid" target="_blank" rel="noopener">
+          <p class="tag">SwiftUI · SwiftData · Canvas</p><h4>HabitGrid</h4>
+          <p>A fast, private, offline habit tracker for iPhone. Every day you show up becomes a tile on a GitHub-style heatmap, with one-tap check-ins, calendar backfill, and daily, weekly, or monthly goals that keep streaks alive. Heatmaps are drawn with a single SwiftUI Canvas for smooth scrolling, stats cover current and best streaks, and achievement cards can be shared as images. No account, no ads, no third-party SDKs, with unit-tested streak logic and CI.</p>
+          <span class="go">View on GitHub →</span>
+        </a>
+
+        <a class="card tilt reveal" href="https://github.com/RaajuPahlowan/DockTune" target="_blank" rel="noopener">
+          <p class="tag">Swift · SwiftUI · AppKit · AppleScript</p><h4>DockTune</h4>
+          <p>A lightweight, native macOS music controller that shows your current track in a compact floating player near the Dock, with no regular Dock icon. It integrates with Apple Music and Spotify for artwork, playback controls, and seeking, supports compact and expanded layouts with a draggable position, menu bar controls, and synced lyrics via LRCLIB. No backend, API keys, or third-party packages.</p>
+          <span class="go">View on GitHub →</span>
+        </a>
+
+        <a class="card tilt reveal" href="https://github.com/RaajuPahlowan/ClipForge" target="_blank" rel="noopener">
+          <p class="tag">Swift · SwiftUI · AppKit · Vision</p><h4>ClipForge</h4>
+          <p>A native, local-first macOS clipboard manager that lives in the menu bar. It keeps searchable history of text, links, images, and files, with a global-hotkey quick paste menu, favorites, collections, and a Paste Stack for sequential pasting. Built-in developer tools handle JSON formatting, Base64 and URL encoding, and offline OCR with Apple's Vision framework. Privacy-minded by design: password manager exclusions, retention limits, and no server, account, or dependencies.</p>
+          <span class="go">View on GitHub →</span>
+        </a>
 
         <a class="card tilt reveal" href="https://github.com/RaajuPahlowan/Hullor-iOS" target="_blank" rel="noopener">
           <p class="tag">iOS · Events · News</p><h4>Hullor</h4>
           <p>Hullor iOS is a native event discovery and ticketing app, built with Swift and UIKit using MVC architecture and a programmatic UI. It uses Firebase Authentication and Cloud Firestore for user accounts, events, news, and saved-event syncing, with features including live search, category filtering, event detail pages with embedded maps, and a trending news feed.</p>
-          <span class="go plain">Personal Project</span>
+          <span class="go">View on GitHub →</span>
         </a>
 
         <a class="card tilt reveal" href="https://github.com/RaajuPahlowan/Tactile-Navigator-Glove" target="_blank" rel="noopener">
@@ -392,14 +410,14 @@
         </a>
 
         <div class="card tilt reveal">
-          <p class="tag">SwiftUI · MVVM · AVPlayer · Combine</p><h4>FmMusic — Live Internet Radio</h4>
-          <p>A live, genre-based streaming radio app consuming the Radio Browser REST API, recreating a classic "no skip" FM listening experience. Built on MVVM with a dedicated audio-service layer (Combine-published playback state) and lock screen controls, enforcing business rules outside the UI layer.</p>
+          <p class="tag">SwiftUI · MVVM</p><h4>Lawyer Seeker</h4>
+          <p>A native SwiftUI app for searching and filtering lawyers by specialization, location, and experience, with detailed credential views and in-app consultation booking.</p>
           <span class="go plain">Personal Project</span>
         </div>
 
         <div class="card tilt reveal">
-          <p class="tag">SwiftUI · MVVM</p><h4>Lawyer Seeker</h4>
-          <p>A native SwiftUI app for searching and filtering lawyers by specialization, location, and experience, with detailed credential views and in-app consultation booking.</p>
+          <p class="tag">SwiftUI · MVVM · AVPlayer · Combine</p><h4>FmMusic — Live Internet Radio</h4>
+          <p>A live, genre-based streaming radio app consuming the Radio Browser REST API, recreating a classic "no skip" FM listening experience. Built on MVVM with a dedicated audio-service layer (Combine-published playback state) and lock screen controls, enforcing business rules outside the UI layer.</p>
           <span class="go plain">Personal Project</span>
         </div>
 
@@ -440,8 +458,8 @@
   <!-- EDUCATION  ·  screen 04: Horizon -->
   <section class="sec center" id="education" data-screen="horizon">
     <div class="panel wide">
-      <p class="eyebrow reveal">Education & Certificates</p>
-      <h2 class="title reveal">Where I learned</h2>
+      <h2 class="eyebrow reveal">Education & Certificates</h2>
+      <!-- <h2 class="title reveal">Where I learned</h2> -->
       <div class="edu-grid">
         <div class="card tilt reveal">
           <p class="tag">Education · Graduated 2026</p><h4>B.Sc. in Computer Science and Engineering</h4>
