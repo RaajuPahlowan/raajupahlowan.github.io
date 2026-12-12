@@ -178,6 +178,12 @@
   h2.title { font-size: clamp(30px, 4.4vw, 46px); font-weight: 700; letter-spacing: -.03em; line-height: 1.1; margin-bottom: 26px; }
 
   /* hero */
+  .hero-portrait {
+    display: block; width: 120px; height: 120px; margin-bottom: 24px;
+    object-fit: cover; object-position: center 35%; border-radius: 50%;
+    border: 1px solid rgba(0,255,127,.55);
+    box-shadow: 0 0 24px rgba(0,255,127,.12);
+  }
   .hero h1 { font-size: clamp(40px, 7vw, 84px); font-weight: 700; letter-spacing: -.04em; line-height: 1.02; }
   .grad { background: linear-gradient(90deg, var(--accent), #3c8bfd); -webkit-background-clip: text; background-clip: text; color: transparent; }
   .hero .role { font-family: var(--mono); font-size: 14px; color: var(--accent); margin: 18px 0 12px; letter-spacing: .08em; }
@@ -234,6 +240,16 @@
   .card .go { margin-top: 16px; font-size: 13px; color: var(--accent); font-weight: 500; }
   .card .go.plain { color: var(--muted); }
 
+  .proj-grid > .card { min-width: 0; padding: 0; }
+  .project-media {
+    aspect-ratio: 4 / 3; margin: 10px 10px 0; border-radius: 10px;
+    overflow: hidden; background: #080e13; border: 1px solid var(--line);
+  }
+  .project-media img { display: block; width: 100%; height: 100%; object-fit: contain; }
+  .project-info { display: flex; flex-direction: column; flex: 1; padding: 22px 24px 24px; }
+  .proj-grid .tag { flex: none; }
+  .proj-grid > a.card:focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; }
+
   /* education */
   .edu-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
   .edu-grid .card { min-height: 0; }
@@ -264,6 +280,7 @@
   }
   @media (max-width: 700px) {
     .sec { padding: 90px 16px 50px; }
+    .hero-portrait { width: 90px; height: 90px; margin-bottom: 20px; }
     #projects { padding-top: 28vh; }
     .glass { padding: 24px 20px; }
     .top { padding: 16px; }
@@ -312,6 +329,7 @@
   <!-- HERO  ·  screen 01: Studio -->
   <section class="sec hero" id="hero" data-screen="studio">
     <div class="panel">
+      <img class="hero-portrait reveal" src="assets/projects/Profile_img.JPG" alt="Portrait of Raaju Pahlowan" width="120" height="120" decoding="async" fetchpriority="high">
       <p class="eyebrow reveal">Cross-platform Apple Developer</p>
       <h1 class="reveal"><span class="grad">Raaju<br>Pahlowan</span></h1>
       <p class="role reveal">A detail-obsessed iOS & macOS developer</p>
@@ -384,78 +402,79 @@
       <h2 class="eyebrow reveal">Featured Projects</h2>
       <!-- <h2 class="title reveal">Some of my notable works</h2> -->
       <div class="proj-grid">
+          
+          <a class="card tilt reveal" href="https://github.com/RaajuPahlowan/Blinko" target="_blank" rel="noopener">
+            <div class="project-media">
+              <img src="assets/projects/Blinko.webp" alt="Blinko music, focus timer, clipboard, and file panels on macOS" width="1200" height="900" loading="lazy" decoding="async">
+            </div>
+            <div class="project-info">
+              <p class="tag">SwiftUI · AppKit · EventKit</p>
+              <h4>Blinko</h4>
+              <p>A native macOS companion with animated, cursor-following eyes and a Dynamic Island-inspired panel. Brings together Spotify controls, a focus timer, calendar events, battery status, opt-in clipboard history, files, and local notes.</p>
+              <span class="go">View on GitHub →</span>
+            </div>
+          </a>
+
+          <a class="card tilt reveal" href="https://github.com/RaajuPahlowan/StepByStep" target="_blank" rel="noopener">
+            <div class="project-media">
+              <img src="assets/projects/StepByStep.webp" alt="StepByStep iPhone screens showing task breakdowns and progress" width="1200" height="900" loading="lazy" decoding="async">
+            </div>
+            <div class="project-info">
+              <p class="tag">SwiftUI · Apple Foundation Models</p>
+              <h4>StepByStep</h4>
+              <p>An iOS productivity app that turns big tasks into manageable steps with on-device AI on supported devices. Includes adjustable detail, nested subtasks, progress tracking, local storage, and offline template fallback.</p>
+              <span class="go">View on GitHub →</span>
+            </div>
+          </a>
+
+          <div class="card tilt reveal">
+            <div class="project-media">
+              <img src="assets/projects/LawyerSeeker.webp" alt="Lawyer Seeker iPhone screens for finding legal professionals" width="1200" height="900" loading="lazy" decoding="async">
+            </div>
+            <div class="project-info">
+              <p class="tag">SwiftUI · MVVM</p>
+              <h4>Lawyer Seeker</h4>
+              <p>A native SwiftUI app designed to help people in Bangladesh find and hire lawyers for property disputes, family law, corporate matters, and general legal consultation. Connects clients with legal professionals based on their needs.</p>
+              <span class="go plain">Personal Project</span>
+            </div>
+          </div>
 
         <a class="card tilt reveal" href="https://github.com/RaajuPahlowan/HabitGrid" target="_blank" rel="noopener">
-          <p class="tag">SwiftUI · SwiftData · Canvas</p><h4>HabitGrid</h4>
-          <p>A fast, private, offline habit tracker for iPhone. Every day you show up becomes a tile on a GitHub-style heatmap, with one-tap check-ins, calendar backfill, and daily, weekly, or monthly goals that keep streaks alive. Heatmaps are drawn with a single SwiftUI Canvas for smooth scrolling, stats cover current and best streaks, and achievement cards can be shared as images. No account, no ads, no third-party SDKs, with unit-tested streak logic and CI.</p>
-          <span class="go">View on GitHub →</span>
+          <div class="project-media">
+            <img src="assets/projects/HabitGrid.webp" alt="HabitGrid habit tracking screens with activity heatmaps" width="1200" height="900" loading="lazy" decoding="async">
+          </div>
+          <div class="project-info">
+            <p class="tag">SwiftUI · SwiftData · Canvas</p>
+            <h4>HabitGrid</h4>
+            <p>An offline iPhone habit tracker with GitHub-style heatmaps, one-tap check-ins, flexible goals, and streak statistics. Built with SwiftUI Canvas and SwiftData, with no account, ads, or third-party SDKs.</p>
+            <span class="go">View on GitHub →</span>
+          </div>
         </a>
 
         <a class="card tilt reveal" href="https://github.com/RaajuPahlowan/DockTune" target="_blank" rel="noopener">
-          <p class="tag">Swift · SwiftUI · AppKit · AppleScript</p><h4>DockTune</h4>
-          <p>A lightweight, native macOS music controller that shows your current track in a compact floating player near the Dock, with no regular Dock icon. It integrates with Apple Music and Spotify for artwork, playback controls, and seeking, supports compact and expanded layouts with a draggable position, menu bar controls, and synced lyrics via LRCLIB. No backend, API keys, or third-party packages.</p>
-          <span class="go">View on GitHub →</span>
+          <div class="project-media">
+            <img src="assets/projects/DockTune.webp" alt="DockTune floating music player and playback controls on macOS" width="1200" height="900" loading="lazy" decoding="async">
+          </div>
+          <div class="project-info">
+            <p class="tag">SwiftUI · AppKit · AppleScript</p>
+            <h4>DockTune</h4>
+            <p>A native macOS music controller that floats near the Dock. Control Apple Music and Spotify with album artwork, playback controls, seeking, and synced lyrics in compact or expanded layouts.</p>
+            <span class="go">View on GitHub →</span>
+          </div>
         </a>
 
         <a class="card tilt reveal" href="https://github.com/RaajuPahlowan/ClipForge" target="_blank" rel="noopener">
-          <p class="tag">Swift · SwiftUI · AppKit · Vision</p><h4>ClipForge</h4>
-          <p>A native, local-first macOS clipboard manager that lives in the menu bar. It keeps searchable history of text, links, images, and files, with a global-hotkey quick paste menu, favorites, collections, and a Paste Stack for sequential pasting. Built-in developer tools handle JSON formatting, Base64 and URL encoding, and offline OCR with Apple's Vision framework. Privacy-minded by design: password manager exclusions, retention limits, and no server, account, or dependencies.</p>
-          <span class="go">View on GitHub →</span>
+          <div class="project-media">
+            <img src="assets/projects/ClipForge.webp" alt="ClipForge clipboard history library and quick paste menu" width="1200" height="800" loading="lazy" decoding="async">
+          </div>
+          <div class="project-info">
+            <p class="tag">SwiftUI · AppKit · Vision</p>
+            <h4>ClipForge</h4>
+            <p>A local-first macOS clipboard manager with searchable history, collections, and a quick paste menu. Includes sequential pasting, developer utilities, and offline text recognition with Apple’s Vision framework.</p>
+            <span class="go">View on GitHub →</span>
+          </div>
         </a>
 
-        <a class="card tilt reveal" href="https://github.com/RaajuPahlowan/Hullor-iOS" target="_blank" rel="noopener">
-          <p class="tag">iOS · Events · News</p><h4>Hullor</h4>
-          <p>Hullor iOS is a native event discovery and ticketing app, built with Swift and UIKit using MVC architecture and a programmatic UI. It uses Firebase Authentication and Cloud Firestore for user accounts, events, news, and saved-event syncing, with features including live search, category filtering, event detail pages with embedded maps, and a trending news feed.</p>
-          <span class="go plain">Personal Project</span>
-        </a>
-
-        <a class="card tilt reveal" href="https://github.com/RaajuPahlowan/Tactile-Navigator-Glove" target="_blank" rel="noopener">
-          <p class="tag">Swift · Bluetooth · Accessibility</p><h4>Tactile Navigator Glove</h4>
-          <p>A wearable assistive glove for visually impaired users. An iOS controller app pairs with ultrasonic sensors over Bluetooth to deliver real-time obstacle feedback via speech (AVSpeechSynthesizer) and haptics. It warns the user with vibration motors on the glove and with spoken alerts from a companion smartphone app powered by Google Text-to-Speech (TTS).</p>
-          <span class="go">View on GitHub →</span>
-        </a>
-
-        <div class="card tilt reveal">
-          <p class="tag">SwiftUI · MVVM</p><h4>Lawyer Seeker</h4>
-          <p>Lawyer Seeker is a native iOS application built entirely with SwiftUI, designed to help users in Bangladesh easily find and hire lawyers based on their legal needs. Whether someone needs a lawyer for property disputes, family law, corporate matters, or general legal consultation, Job Seeker bridges the gap between clients and legal professionals, making legal help more accessible across Bangladesh.</p>
-          <span class="go plain">Personal Project</span>
-        </div>
-
-        <div class="card tilt reveal">
-          <p class="tag">SwiftUI · MVVM · AVPlayer · Combine</p><h4>FMusic</h4>
-          <p>A live, genre-based streaming radio app consuming the Radio Browser REST API, recreating a classic "no skip" FM listening experience.</p>
-          <span class="go plain">Personal Project</span>
-        </div>
-
-        <a class="card tilt reveal" href="https://github.com/RaajuPahlowan/RetroMovie" target="_blank" rel="noopener">
-          <p class="tag">Swift · UIKit · REST APIs</p><h4>RetroMovie</h4>
-          <p>A movie discovery app with cast details, watchlists, and daily trending feeds, backed by REST API integration.</p>
-          <span class="go">View on GitHub →</span>
-        </a>
-
-        <a class="card tilt reveal" href="https://github.com/RaajuPahlowan/iOS-Sightseer" target="_blank" rel="noopener">
-          <p class="tag">SwiftUI · iOS</p><h4>Sightseer</h4>
-          <p>A travel recommendation iOS app built with SwiftUI. Discover destinations, explore sights, and plan trips with a clean, native mobile experience.</p>
-          <span class="go">View on GitHub →</span>
-        </a>
-
-        <a class="card tilt reveal" href="https://github.com/RaajuPahlowan/Bookish-Book-Exchange-Platform" target="_blank" rel="noopener">
-          <p class="tag">PHP · JavaScript · SQL</p><h4>Bookish</h4>
-          <p>A peer-to-peer book exchange platform. Users can list, browse, request, and swap books within their community, promoting sustainable reading habits through sharing.</p>
-          <span class="go">View on GitHub →</span>
-        </a>
-
-        <a class="card tilt reveal" href="https://github.com/RaajuPahlowan/Swift-Playground-Solutions" target="_blank" rel="noopener">
-          <p class="tag">Swift · Algorithms</p><h4>Swift Playground Solutions</h4>
-          <p>A curated collection of Swift algorithm exercises and playground solutions: problem-solving and data structure practice in pure Swift. ★ 3</p>
-          <span class="go">View on GitHub →</span>
-        </a>
-
-        <a class="card tilt reveal" href="https://github.com/RaajuPahlowan/iOS-Assumptions-of-winning" target="_blank" rel="noopener">
-          <p class="tag">Swift · iOS</p><h4>Assumptions of Winning</h4>
-          <p>An iOS app exploring probability and outcome prediction through clean, interactive UI, a playful experiment in game theory and chance.</p>
-          <span class="go">View on GitHub →</span>
-        </a>
 
       </div>
     </div>
