@@ -207,6 +207,29 @@
   .job .co { color: var(--accent); font-weight: 500; margin-top: 2px; }
   .job .meta { font-family: var(--mono); font-size: 12px; color: var(--muted); margin: 6px 0 14px; }
   .job .note { font-size: 14px; font-style: italic; color: var(--muted); padding-bottom: 16px; margin-bottom: 16px; border-bottom: 1px solid var(--line); }
+  .job-showcase {
+    margin: 22px 0 28px; overflow: hidden; border-radius: 16px;
+    border: 1px solid var(--line); background: #040b0b;
+    box-shadow: 0 16px 40px rgba(0,0,0,.25), 0 0 28px rgba(0,255,127,.04);
+    transition: border-color .3s, box-shadow .3s;
+  }
+  .job-showcase:hover {
+    border-color: rgba(0,255,127,.4);
+    box-shadow: 0 16px 40px rgba(0,0,0,.3), 0 0 32px rgba(0,255,127,.09);
+  }
+  .job-showcase figcaption {
+    display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap;
+    gap: 8px 16px; padding: 14px 18px; border-bottom: 1px solid var(--line);
+    background: linear-gradient(110deg, rgba(0,255,127,.07), transparent);
+    font-family: var(--mono); font-size: 10px; letter-spacing: .12em; text-transform: uppercase;
+  }
+  .job-showcase-label { display: inline-flex; align-items: center; gap: 9px; color: var(--accent); }
+  .job-showcase-label::before {
+    content: ''; width: 6px; height: 6px; flex-shrink: 0; border-radius: 50%;
+    background: var(--accent); box-shadow: 0 0 10px rgba(0,255,127,.5);
+  }
+  .job-showcase-platform { color: var(--muted); }
+  .job-showcase img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: contain; }
   .bullets { display: grid; gap: 11px; }
   .bullets li { position: relative; padding-left: 20px; font-size: 14.5px; color: #b7cbc2; line-height: 1.65; }
   .bullets li::before { content: '▹'; position: absolute; left: 0; color: var(--accent); }
@@ -351,9 +374,16 @@
         <p class="co">Bdjobs.com Ltd. · Full-time</p>
         <p class="meta">Nov 2025 – Present · Dhaka, Bangladesh</p>
         <p class="note">Bangladesh's largest job platform: a high-volume native iOS app serving a large user base.</p>
+        <figure class="job-showcase">
+          <figcaption>
+            <span class="job-showcase-label">Selected work · Bdjobs</span>
+            <span class="job-showcase-platform">Native iOS · Swift / UIKit</span>
+          </figcaption>
+          <img src="assets/projects/bdjobs.jpeg" alt="Bdjobs iOS app screens showcasing AI matching, match breakdown, company insights, job listings, saved jobs, and skills and certifications" width="1344" height="756" loading="lazy" decoding="async">
+        </figure>
         <ul class="bullets">
           <li>Design, develop, and maintain features for a production native iOS app (<b>Swift, UIKit</b>), using both <b>Storyboard/Auto Layout</b> and <b>programmatic UI</b></li>
-          <li>Delivered the <b>AI Matching Assessment, Company Insight, Saved Jobs, Skills section, Customised CV Module and more</b> features in line with business and UX requirements</li>
+          <li>Delivered the <b>AI Matching Assessment, Company Insight, Saved Jobs, Skills section, Notifications, Customised CV Module and more</b> features in line with business and UX requirements</li>
           <li>Built the app's <b>end-to-end push notification system — FCM/APNs integration,</b> a unified handler for 20+ notification types, local persistence, and deep-link routing to the right in-app screen</li>
           <li>Integrate and maintain <b>200+ REST APIs (Alamofire)</b> for real-time job listing and application data, handling asynchronous responses and JSON parsing end to end</li>
           <li>Owned the <b>authentication networking layer</b>: an <b>Alamofire interceptor</b> handling user and public (logged-out) tokens, <b>single-flight token refresh</b> with automatic retry on 401, <b>Keychain</b> token storage, proactive public-token renewal from <b>JWT expiry</b>, and a <b>feature flag</b> for safe rollback</li>
